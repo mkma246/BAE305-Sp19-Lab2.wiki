@@ -27,9 +27,7 @@ This lab functioned as a basic introduction to soldering, as well as the initial
 ## Assembly Procedures
 1. Attach one of the rear motor mounts to one of the motors by first holding the wires in place and sliding the mount in from the side and over the wires. Once on, continue holding the wires and twist the mount so that the circular portion sits directly over the wires. You might need to cut off the zip tie that sits over the wires first. Repeat for the second motor mount and motor. 
 ![Image From Sparkfun: https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/2-motors-and-wheels](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit-41.jpg)
-
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit-42.jpg)
-
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit-43.jpg)
 _Images from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/2-motors-and-wheels_
 
