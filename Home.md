@@ -22,7 +22,7 @@ This lab functioned as a basic introduction to soldering, as well as the initial
 * 4x AA Batteries
 * Soldering iron
 * Solder
-* 5x double header pins
+* 5x doubleheader pins
 
 ## Assembly Procedures
 1. Attach one of the rear motor mounts to one of the motors by first holding the wires in place and sliding the mount in from the side and over the wires. Once on, continue holding the wires and twist the mount so that the circular portion sits directly over the wires. You might need to cut off the zip tie that sits over the wires first. Repeat for the second motor mount and motor. 
@@ -31,7 +31,7 @@ This lab functioned as a basic introduction to soldering, as well as the initial
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit-43.jpg)
 _Images from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/2-motors-and-wheels_
 
-2. Attach the one of the front motor mounts to each of the motors by sliding the motor mounts over the protruding mount. This might require a little extra force, or some scissors to increase the size of the hole, as often one or both pieces are slightly misshapen. The circular sides of front motor mounts should match the direction of the rear motor mounts. 
+2. Attach one of the front motor mounts to each of the motors by sliding the motor mounts over the protruding mount. This might require a little extra force, or some scissors to increase the size of the hole, as often one or both pieces are slightly misshapen. The circular sides of front motor mounts should match the direction of the rear motor mounts. 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit-44.jpg)
 _Image from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/2-motors-and-wheels_
 
@@ -66,6 +66,11 @@ Your robot should now look something like this:
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit-69.jpg)
 _Image from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/5-chassis_
 
-12. 
-13. 
+12. Insert all four AA batteries into the battery holder, facing the correct direction. 
+
+13. Insert the battery holder into the back cavity of the robot, positioning it so that the barrel jack protrudes the left side of the chassis. Hold the battery pack in place as you use the battery pack clip to secure it in place by snapping it into the small verticle holes in the bottom plate. 
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit_Reshoot-04.jpg)
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit_Reshoot-06.jpg)
+_Images from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/9-batteries_
+
 14. 
