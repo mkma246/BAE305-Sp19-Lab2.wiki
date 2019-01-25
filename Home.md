@@ -74,6 +74,7 @@ _Image from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-
 _Images from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/9-batteries_
 
 By this point your robot should look something like this: 
+![](https://pbs.twimg.com/media/DxuWvkbXQAAyUt0.jpg:large)
 
 14. 
 15. 
