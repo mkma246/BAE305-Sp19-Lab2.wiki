@@ -45,13 +45,27 @@ At this point your robot should resemble this:
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit_Brian_Revisions-08.jpg)
 _Image from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/2-motors-and-wheels_
 
-5. 
-6. 
-7. 
-8. 
-9. 
-10. 
-11. 
+5. Attach the two line follower boards to the line follower mount to the outermost pegs. This attachment will not snap on but should sit in place. Make sure the sensors are facing down and away from the clip of the mount. Place the line follower mount plate over the top of the line follower mount so that the center clip pokes through the center slot. Again, this will not snap on, but will instead sit solidly. 
+
+6. Attach three of the jumper cables, colored black, red, and white, to each of the line follower boards (six cables total). Connect the black cable to the GND Redbot sensor, the red cable to the VCC RedBot sensor, and the white cable to the OUT sensor. 
+
+7. Attach the line follower assembly to the chassis by sliding the pins protruding from the top of the line follower up through the bottom of the chassis, pulling the cables up through the large hole in the bottom of the plate. This should snap in place.
+
+8. Attach the nub caster to the chassis by snapping it up through the slot on the back (the side opposite of the motors) of the plate
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit_Reshoot-02.jpg)
+_Image from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/5-chassis_
+
+9. Attach the four side struts to the chassis by snapping them into the four corners of the bottom chassis plate.
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit-64.jpg)
+_Image from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/5-chassis_
+
+10. Place the top chassis plate on top of the bottom chassis assembly without snapping it into place. Instead, route the cables sandwiched between the plates through the small ovals on both sides of the top plate -- cables on the left go through the left oval, and cables on the right go up through the right oval. 
+11. Snap the top plate into place using the four side struts secured to the bottom plate. 
+
+Your robot should now look something like this:
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit-69.jpg)
+_Image from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/5-chassis_
+
 12. 
 13. 
 14. 
