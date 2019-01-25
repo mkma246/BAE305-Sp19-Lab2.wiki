@@ -14,9 +14,28 @@ This lab functioned as a basic introduction to soldering, as well as the initial
 * 1x Line Follower Mount
 * 1x Line Follower Mount Plate
 * 2x Line Follower Board
-* 6x Jumper Cable
+* 12x Jumper Cable
 * 4x Side Strut
 * 1x Nub Caster
 * 1x Battery Pack Clip
 * 1x Battery Holder
 * 4x AA Batteries
+* Soldering iron
+* Solder
+* 5x double header pins
+
+## Assembly Procedures
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
+10. 
+11. 
+12. 
+13. 
+14. 
