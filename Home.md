@@ -77,6 +77,7 @@ By this point your robot should look something like this:
 ![](https://pbs.twimg.com/media/DxuWvkbXQAAyUt0.jpg:large)
 
 14. 
+
 15. 
 16. 
 17. 
