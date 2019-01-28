@@ -44,6 +44,7 @@ _Images from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with
 _Image from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/2-motors-and-wheels_
 
 3. Attach the motor structures to the chassis by snapping the motor mounts into the horizontal slots on the left and right of the plate. Make sure the rounded edges face the inside of the plate. 
+
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit_Brian_Revisions-10.jpg)
 
 _Image from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/2-motors-and-wheels_
