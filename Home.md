@@ -14,7 +14,7 @@ This lab functioned as a basic introduction to soldering, as well as the initial
 * 1x Line Follower Mount
 * 1x Line Follower Mount Plate
 * 2x Line Follower Board
-* 12x Jumper Cable
+* 18x Jumper Cable
 * 4x Side Strut
 * 1x Nub Caster
 * 1x Battery Pack Clip
@@ -23,6 +23,11 @@ This lab functioned as a basic introduction to soldering, as well as the initial
 * Soldering iron
 * Solder
 * 5x doubleheader pins
+* 1x Sparkfun Breadboard Power Supply Stick
+* 1x Sparkfun Motor Driver
+* 1x Breadboard with sticky back
+* 1x Sparkfun RedBoard
+
 
 ## Assembly Procedures
 1. Attach one of the rear motor mounts to one of the motors by first holding the wires in place and sliding the mount in from the side and over the wires. Once on, continue holding the wires and twist the mount so that the circular portion sits directly over the wires. You might need to cut off the zip tie that sits over the wires first. Repeat for the second motor mount and motor. 
@@ -76,11 +81,18 @@ _Images from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with
 By this point your robot should look something like this: 
 ![](https://pbs.twimg.com/media/DxuWvkbXQAAyUt0.jpg:large)
 
-14. 
+14. Next, solder in all 5 doubleheader pins to the Sparkfun Breadboard Power Supply Stick (the small, narrow red circuit board.) Secure two of the doubleheader pins to either side of the power supply stick protruding down below the plate. The final doubleheader pin should be secured so that it protrudes upward. Attach the power supply stick to the breadboard.
+![](https://pbs.twimg.com/media/DyBR7VDW0AE8zB8.jpg:large)
 
-15. 
-16. 
-17. 
-18. 
-19. 
-20. 
+15. Attach the breadboard to the front of the robot by pealing the sticky from the back of the breadboard
+
+16. Plug the motor driver into the breadboard 
+
+17. Attach the RedBoard to the back of the robot by using two black clips. Snap the clips into the robot.
+
+18. Finally, using the remaining 12 wires, complete the circuit according to the table below
+![](https://pbs.twimg.com/media/DyBWnozW0AAYJwj.jpg:large)
+
+Your robot should now look something like this, and once plugged in is ready for function:
+![](https://pbs.twimg.com/media/DyBXGy6XgAAHnzg.jpg:large)
+
